@@ -155,10 +155,10 @@ pip install pycryptodome
 
 ## Author
 
-**[Your Full Name]**  
+**Ankit Kumar, Aryan Maurya, Vishal**
 Civil Engineering Department  
-[Your College Name]  
-Information Security Course Assignment — 2024-25
+NIT Kurukshetra 
+Information Security Course Assignment — 2025-26
 
 ---
 
